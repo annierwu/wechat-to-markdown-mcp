@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "wechat-to-markdown": {
+      "command": "uvx",
+      "args": [
+        "wechat-to-markdown-mcp"
+      ]
+    }
+  }
+}
